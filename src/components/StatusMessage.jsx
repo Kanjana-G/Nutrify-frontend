@@ -1,0 +1,1 @@
+export default function StatusMessage({type='error',children}){return children?<p className={`status-message ${type}`} role="status">{children}</p>:null}
